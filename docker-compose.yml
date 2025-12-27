@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  charity-db:
+    image: postgres
+    container_name: demo_main
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=Kz123456
+      - POSTGRES_DB=demo
+    ports:
+      - "2345:5432"
+
+  charity-test-db:
+    image: postgres
+    container_name: demo_test
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=Kz123456
+      - POSTGRES_DB=demo
+    ports:
+      - "2346:5432"
